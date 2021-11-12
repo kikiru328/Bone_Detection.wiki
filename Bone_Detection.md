@@ -60,12 +60,12 @@ Welcome to the Bone_Detection wiki!
  ![image](https://user-images.githubusercontent.com/60537388/141225867-bafa87a5-c773-4942-a95c-269ee07f85ed.png)
 
 
-# Teammates
-  - Kwanghun Kim. https://www.github.com/kikiru328
-  - Yubeen Song. https://github.com/yibnn
-  - Hyejeong Choi. https://github.com/601chl
-  - Seunghey Chae. https://github.com/SeunghyeChae
-  - Jonghyeon Lee. https://github.com/Jjongu
+# 팀원 / [Teammates]
+  - 김광훈 Kwanghun Kim. https://www.github.com/kikiru328
+  - 송유빈 Yubeen Song. https://github.com/yibnn
+  - 최혜정 Hyejeong Choi. https://github.com/601chl
+  - 채승혜 Seunghey Chae. https://github.com/SeunghyeChae
+  - 이종현 Jonghyeon Lee. https://github.com/Jjongu
   
   
   
